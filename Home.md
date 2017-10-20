@@ -2,9 +2,6 @@
 ***
 
 
-*Goossens Jonathan
-***
-
+`*`Goossens Jonathan
 *de Mahieu Benoit
-***
 
