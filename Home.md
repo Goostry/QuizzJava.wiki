@@ -1,7 +1,5 @@
 ## Composition du groupe:
-***
 
-
-`*`Goossens Jonathan
-*de Mahieu Benoit
+* Goossens Jonathan
+* de Mahieu Benoit
 
