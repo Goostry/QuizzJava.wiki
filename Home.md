@@ -10,7 +10,7 @@
 <ol>
 <li><a href="https://github.com/JonGoo/QuizzJava/wiki/Cahier-de-charges-(Client-Version)">Cahier de charges (Client Version)</a></li>
 <li><a href="https://github.com/JonGoo/QuizzJava/wiki/Cahier-de-charges-(Technical-Version)">Cahier de charges (Technical Version)</a></li>
-<li><a href="">Diagramme UML</a></li>
+<li><a href="https://github.com/JonGoo/QuizzJava/wiki/Diagramme-UML">Diagramme UML</a></li>
 <li><a href="">Mode d'emploie d'installation</a></li>
 </ol>
 
