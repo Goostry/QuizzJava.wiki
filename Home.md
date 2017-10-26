@@ -8,7 +8,7 @@
 <h2>Table des matières: </h2>
 
 <ol>
-<li><a href="">Cahier de charges (Client Version)</a></li>
+<li><a href="https://github.com/JonGoo/QuizzJava/wiki/Cahier-de-charges-(Client-Version)">Cahier de charges (Client Version)</a></li>
 <li><a href="">Cahier de charges (Technical Version)</a></li>
 <li><a href="">Diagramme UML</a></li>
 <li><a href="">Mode d'emploie d'installation</a></li>
