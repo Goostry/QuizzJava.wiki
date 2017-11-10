@@ -2,6 +2,6 @@
 
 <div>
 
-<img src="https://github.com/JonGoo/QuizzJava/DiagrammeUML.jpg">
+<img src="https://github.com/JonGoo/QuizzJava/blob/master/DiagrammeUML.jpg">
 
 </div>
