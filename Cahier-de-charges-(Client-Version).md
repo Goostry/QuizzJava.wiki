@@ -1,8 +1,8 @@
 <h2>Cahier de charges (Client Version)</h2>
 
 <div>
-<p>L’application sera mise sous forme de jeux questionnaire. Dans un premier temps le joueur va devoir choisir entre une partie individuelle ou en battle. </p>
-<p>Chaque joueur va avoir un score et chaque fois qu’il réussit des questionnaires il va gagner un certain nombre de points (plus la note est élevée plus il obtient de points). </p>
+<p>L’application sera mise sous forme de jeux questionnaire. Dans un premier temps le joueur va devoir choisir entre une partie individuelle. </p>
+<p>Chaque joueur va avoir un score et chaque fois qu’il réussit des questionnaires il va gagner un certain nombre de points (plus la note est élevée plus il obtient de points). Grâce à ces points, il pourra débloquer des niveaux supérieurs dans le sujet désiré.</p>
 </div>
 <div>
 <h3>Mode Individuel</h3>
