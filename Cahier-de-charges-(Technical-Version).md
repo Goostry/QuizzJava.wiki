@@ -24,5 +24,5 @@ Si le joueurs veut débloquer le niveau 2, il devra dépenser 200 points pour po
 </div>
 <div>
 <h3>Page de questions</h3>
-<p>Dans cette page, les questions sont choisies aléatoirement dans la base de données en fonction du sujet et du niveau de celle-ci. Les réponses sont quand à elles aussi mélangées et sont représentées dans des boutons. Le programme va poser 3 questions et affichera a chaque fois que le joueur aura répondu si celui-ci a juste ou non ! Une fois que le joueurs aura répondu à ces 3 questions, il est renvoyé à la pag de choix de sujet et ses points auront évolués.</p>
+<p>Dans cette page, les questions sont choisies aléatoirement dans la base de données en fonction du sujet et du niveau de celle-ci. Les réponses sont quand à elles aussi mélangées et sont représentées dans des boutons. Le programme va poser 3 questions et changera les points du joueur s'il a bien répondu ! Une fois que le joueurs aura répondu à ces 3 questions, il est renvoyé à la page de choix de sujet, il pourra donc continuer à jouer !</p>
 </div>
