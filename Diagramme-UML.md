@@ -1,7 +1,7 @@
 <h2>Diagramme UML</h2>
 <div>
-<p>Jonathan Goossens 2TL2</p>
-<p>de Mahieu Benoit 2TL2</p>
+<p>Jonathan Goossens 2TL2
+<br>de Mahieu Benoit 2TL2</p>
 </div>
 <div>
 
