@@ -5,6 +5,6 @@
 </div>
 <div>
 
-<img src="https://github.com/JonGoo/QuizzJava/blob/master/QuizzUML.png">
+<img src="https://github.com/JonGoo/QuizzJava/blob/master/QuizzUML_Final.png">
 
 </div>
