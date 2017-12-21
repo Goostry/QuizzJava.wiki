@@ -1,6 +1,6 @@
 <h2>Mode d’emploi d'installation</h2>
 <ol>
-<li>Télécharger la version jar du projet ici</li>
+<li>Télécharger la version jar du projet [ici](https://github.com/JonGoo/QuizzJava/blob/master/Jeu%2BBDD/joueur)</li>
 <li>Télécharger le document questions ici</li>
 <li>Télécharger le document joueur ici</li>
 <li>Télécharger le document proposition ici</li>
